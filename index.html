@@ -142,7 +142,17 @@ document.getElementById('targetPrice').textContent='目標利益に必要な販�
 
 </script>
 
-</body>
+<script>
+
+document.querySelectorAll('input').forEach(input => {
+
+  input.addEventListener('input', calculate);
+
+});
+
+calculate();
+
+</script></body>
 
 </html>
  
